@@ -40,11 +40,11 @@ footer{padding:25px 0;color:var(--muted);font-size:13px;border-top:1px solid var
 <form id="productForm"><input type="hidden" name="id"><div class="field"><label>Product name *</label><input name="name" required></div><div class="row2"><div class="field"><label>Category *</label><select name="category"><option>Antifungal Soap</option><option>Ointment & Cream</option><option>Lotion</option><option>Face Wash</option><option>Other</option></select></div><div class="field"><label>Price (optional)</label><input name="price" placeholder="e.g. 120"></div></div><div class="field"><label>Description</label><textarea name="description"></textarea></div><div class="field"><label>Product image</label><input name="image" type="file" accept="image/*"></div><div class="field"><label><input name="is_private" type="checkbox" style="width:auto"> Private product (hidden from public catalog)</label></div><button class="btn">Save product</button></form></div></div>
 <div class="overlay" id="privateModal"><div class="modal"><div class="modalhead"><h2>Private one-time link</h2><button class="x" data-close="privateModal">✕</button></div><div id="privateLinkResult" class="notice"></div><button class="btn" id="copyPrivate">Copy link</button></div></div>
 <script>
-const SUPABASE_URL = "YOUR_SUPABASE_PROJECT_URL";
-const SUPABASE_ANON_KEY = "YOUR_SUPABASE_ANON_KEY";
+const SUPABASE_URL = "https://jytkktnkganwcwnbcfwu.supabase.co";
+const SUPABASE_ANON_KEY = "sb_publishable_9Cm0x6ffJz_7iIEfsR-0_A_Uo71M4zO";
 const STORE_NAME = "Wholesale Bazar";
 // Set your WhatsApp number in international format without + or spaces, e.g. 88017XXXXXXXX.
-const WHATSAPP_NUMBER = "8801XXXXXXXXX";
+const WHATSAPP_NUMBER = "8801635003868";
 let sb=null, products=[], selectedProduct=null, editingProduct=null, lastPrivateLink="";
 const $=s=>document.querySelector(s);
 const show=(id)=>$("#"+id).style.display="flex";
